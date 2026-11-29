@@ -1,0 +1,44 @@
+{
+  "server": "rustdesk.vipsolucoes.com",
+  "serverPort": "21116",
+  "key": "196DuH83eJlCu7ovVonIW0aXb0MY6h9+CasalgH36SY=",
+  "apiServer": "https://rustdesk.vipsolucoes.com",
+  "appname": "SuporteVIP",
+  "filename": "suportevip",
+  "compname": "VIP Solucoes",
+  "androidappid": "com.carriez.flutter_hbb",
+  "urlLink": "https://rustdesk.vipsolucoes.com",
+  "downloadLink": "https://rustdesk.vipsolucoes.com/downloads",
+  "delayFix": "true",
+  "xOffline": "false",
+  "removeNewVersionNotif": "true",
+  "custom": {
+    "app-name": "Suporte VIP",
+    "override-settings": {
+      "hide-powered-by-me": "Y",
+      "allow-auto-update": "N",
+      "enable-lan-discovery": "Y",
+      "allow-auto-disconnect": "N",
+      "access-mode": "custom",
+      "enable-keyboard": "Y",
+      "enable-clipboard": "Y",
+      "enable-file-transfer": "Y",
+      "enable-audio": "Y",
+      "enable-tunnel": "Y",
+      "enable-remote-restart": "Y",
+      "enable-record-session": "Y",
+      "enable-block-input": "Y",
+      "allow-remote-config-modification": "N",
+      "direct-server": "N",
+      "approve-mode": "password",
+      "allow-hide-cm": "N",
+      "allow-remove-wallpaper": "Y",
+      "enable-remote-printer": "Y",
+      "enable-camera": "Y",
+      "enable-terminal": "Y"
+    },
+    "default-settings": {
+      "verification-method": "use-both-passwords"
+    }
+  }
+}
