@@ -1,0 +1,36 @@
+{
+  "server": "rustdesk.vipsolucoes.com",
+  "serverPort": "21116",
+  "key": "196DuH83eJlCu7ovVonIW0aXb0MY6h9+CasalgH36SY=",
+  "apiServer": "https://rustdesk.vipsolucoes.com",
+  "appname": "VipDesk",
+  "filename": "vipdesk",
+  "compname": "VIP Solucoes",
+  "androidappid": "com.carriez.flutter_hbb",
+  "urlLink": "https://rustdesk.vipsolucoes.com",
+  "downloadLink": "https://rustdesk.vipsolucoes.com/downloads",
+  "delayFix": "true",
+  "xOffline": "false",
+  "removeNewVersionNotif": "true",
+  "icon": "vip/vipdesk-icone-256.png",
+  "logo": "vip/logo-vipdesk.png",
+  "privacy": "",
+  "themeColor": "C94F00",
+  "themeSurfaceLight": "FFF1E6",
+  "themeSurfaceDark": "2A2D36",
+  "themeMeColor": "E55C00",
+  "custom": {
+    "app-name": "VipDesk",
+    "override-settings": {
+      "custom-rendezvous-server": "rustdesk.vipsolucoes.com",
+      "api-server": "https://rustdesk.vipsolucoes.com",
+      "hide-powered-by-me": "Y",
+      "allow-auto-update": "N",
+      "direct-server": "N",
+      "approve-mode": "password-click"
+    },
+    "default-settings": {
+      "verification-method": "use-both-passwords"
+    }
+  }
+}
