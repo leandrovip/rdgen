@@ -7,6 +7,10 @@ on:
             description: 'RustDesk version, used to select a compatible privacy DLL'
             type: string
             default: ''
+        config:
+            description: 'arquivo de configuracao do app (le o campo privacy, opcional)'
+            type: string
+            default: 'vip/suportevip.json'
         upload-artifact:
           type: boolean
           default: true
@@ -49,8 +53,31 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Download the source code
+        shell: bash
         run: |
           git clone https://github.com/rustdesk-org/RustDeskTempTopMostWindow RustDeskTempTopMostWindow
+          git -C RustDeskTempTopMostWindow checkout ecd8d6a139eee76845ea66423fb739af450fda90
+
+      # tela de privacidade opcional: campo "privacy" do JSON (png no repo); pula se vazio ou ausente
+      - name: Privacy screen (optional)
+        shell: python
+        env:
+          VIP_CONFIG: ${{ inputs.config }}
+        run: |
+          import json, os
+          with open(os.environ['VIP_CONFIG'], encoding='utf-8') as f:
+              p = json.load(f).get('privacy', '')
+          if not p or not os.path.isfile(p):
+              print(f"privacy ignorado (campo vazio ou arquivo ausente): '{p}'")
+          else:
+              data = open(p, 'rb').read()
+              lines = []
+              for i in range(0, len(data), 20):
+                  lines.append(', '.join(f"0x{b:02x}" for b in data[i:i+20]))
+              with open('RustDeskTempTopMostWindow/WindowInjection/img.cpp', 'w') as out:
+                  out.write('#include "pch.h"\n#include "./img.h"\n\nconst unsigned char g_img[] = {\n')
+                  out.write(',\n'.join(lines) + '\n};\n\nconst long long g_imgLen = sizeof(g_img);\n')
+              print(f"privacy aplicado: {p}")
 
       - name: Build the project
         uses: nick-fields/retry@v4
@@ -61,8 +88,6 @@ jobs:
           shell: pwsh
           command: |
             cd RustDeskTempTopMostWindow
-            git checkout ecd8d6a139eee76845ea66423fb739af450fda90
-            if ($LASTEXITCODE -ne 0) { throw "Failed to checkout privacy DLL source" }
             msbuild ${{ env.project_path }} -p:Configuration=${{ inputs.configuration }} -p:Platform=${{ inputs.platform }} /p:TargetVersion=${{ inputs.target_version }}
 
       - name: Archive build artifacts
