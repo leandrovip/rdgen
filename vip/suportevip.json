@@ -56,7 +56,11 @@
       "enable-remote-printer": "Y",
       "enable-camera": "Y",
       "enable-terminal": "Y",
-      "theme": "light"
+      "theme": "light",
+      "allow-command-line-settings-when-settings-disabled": "Y",
+      "hide-help-cards": "Y",
+      "hide-stop-service": "Y",
+      "disable-change-id": "Y"
     },
     "default-settings": {
       "verification-method": "use-both-passwords"
