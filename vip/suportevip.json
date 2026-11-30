@@ -12,9 +12,29 @@
   "delayFix": "true",
   "xOffline": "false",
   "removeNewVersionNotif": "true",
+  "icon": "vip/icone-256.png",
+  "logo": "vip/logo-suportevip.png",
+  "privacy": "",
+  "contact": {
+    "text": "Fale com o suporte pelo WhatsApp",
+    "subtext": "(17) 99160-2494",
+    "url": "https://v1p.in/viperp-suporte",
+    "icon": "vip/whatsapp.svg",
+    "textColor": "075E54"
+  },
+  "themeColor": "C94F00",
+  "themeSurfaceLight": "FFF1E6",
+  "themeSurfaceDark": "2A2D36",
+  "themeMeColor": "E55C00",
   "custom": {
     "app-name": "SuporteVIP",
+    "conn-type": "incoming",
+    "disable-settings": "Y",
+    "disable-ab": "Y",
+    "disable-account": "Y",
     "override-settings": {
+      "custom-rendezvous-server": "rustdesk.vipsolucoes.com",
+      "api-server": "https://rustdesk.vipsolucoes.com",
       "hide-powered-by-me": "Y",
       "allow-auto-update": "N",
       "enable-lan-discovery": "Y",
@@ -35,7 +55,8 @@
       "allow-remove-wallpaper": "Y",
       "enable-remote-printer": "Y",
       "enable-camera": "Y",
-      "enable-terminal": "Y"
+      "enable-terminal": "Y",
+      "theme": "light"
     },
     "default-settings": {
       "verification-method": "use-both-passwords"
