@@ -13,7 +13,7 @@
   "xOffline": "false",
   "removeNewVersionNotif": "true",
   "custom": {
-    "app-name": "Suporte VIP",
+    "app-name": "SuporteVIP",
     "override-settings": {
       "hide-powered-by-me": "Y",
       "allow-auto-update": "N",
