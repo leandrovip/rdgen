@@ -27,7 +27,8 @@
       "hide-powered-by-me": "Y",
       "allow-auto-update": "N",
       "direct-server": "N",
-      "approve-mode": "password-click"
+      "approve-mode": "password-click",
+      "allow-remove-wallpaper": "N"
     },
     "default-settings": {
       "verification-method": "use-both-passwords"
